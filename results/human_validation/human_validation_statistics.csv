@@ -1,0 +1,7 @@
+analysis,metric,estimate,ci_lower,ci_upper,p_value,n
+Inter-rater agreement,Relevance,0.9183,,,,60
+Inter-rater agreement,Faithfulness,0.866,,,,60
+Qwen-human Spearman,Relevance,0.645,0.4474,0.7911,,60
+Qwen-human Spearman,Faithfulness,0.2401,-0.0465,0.4563,,60
+System comparison (B-A),Relevance,-0.4667,-0.8333,-0.1111,0.01835,30
+System comparison (B-A),Faithfulness,-0.1111,-0.3778,0.1111,0.50607,30

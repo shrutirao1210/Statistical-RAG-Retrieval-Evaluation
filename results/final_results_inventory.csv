@@ -1,0 +1,16 @@
+experiment,file,size_kb
+scifact_test,results/scifact_test/comparisons.csv,2.58
+scifact_test,results/scifact_test/per_query_metrics.csv,95.82
+scifact_test,results/scifact_test/report.md,4.77
+scifact_test,results/scifact_test/summary.csv,1.85
+hard_minilm_revised,results/hard_minilm_revised/comparisons.csv,7.44
+hard_minilm_revised,results/hard_minilm_revised/per_query_metrics.csv,19.37
+hard_minilm_revised,results/hard_minilm_revised/report.md,10.16
+hard_minilm_revised,results/hard_minilm_revised/summary.csv,2.78
+docmind,results/docmind/comparisons.csv,4.64
+docmind,results/docmind/per_query_metrics.csv,19.05
+docmind,results/docmind/report.md,7.66
+docmind,results/docmind/summary.csv,2.66
+human_validation,results/human_validation/human_qwen3b_comparison.csv,606.27
+human_validation,results/human_validation/human_validation_report.md,1.73
+human_validation,results/human_validation/human_validation_statistics.csv,0.39

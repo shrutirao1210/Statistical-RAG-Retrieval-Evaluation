@@ -1,0 +1,18 @@
+# Tested environment snapshot from Google Colab
+# Python 3.13.16
+# This records the environment used for the reported experiments.
+# It is a reproducibility reference, not a guarantee that every
+# package wheel is available on every operating system or Python version.
+
+numpy==2.4.6
+scikit-learn==1.6.1
+faiss-cpu==1.16.1
+PyYAML==6.0.4
+sentence-transformers==5.7.0
+transformers==5.24.0
+torch==2.14.1+cu130
+scipy==1.16.3
+pandas==2.2.3
+pytest==8.4.2
+accelerate==1.16.0
+bitsandbytes==0.50.2

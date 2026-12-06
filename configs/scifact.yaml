@@ -1,0 +1,39 @@
+corpus_path: datasets/scifact_adapted/corpus
+eval_path: datasets/scifact_adapted/eval_set.json
+output_dir: results/scifact_test
+seed: 20261205
+ks:
+- 1
+- 3
+- 5
+alpha: 0.05
+n_boot: 10000
+n_perm: 20000
+answer_sentences: 2
+primary_metric: ndcg@5
+embedder:
+  name: tfidf
+  svd_dim: null
+index_kind: numpy
+judge:
+  name: local
+  faithfulness_threshold: 0.5
+  utilization_threshold: 0.5
+configs:
+- name: tfidf_baseline
+  chunk_size: 180
+  overlap: 30
+  top_k: 10
+  embedder:
+    name: tfidf
+    svd_dim: null
+- name: minilm_dense
+  chunk_size: 180
+  overlap: 30
+  top_k: 10
+  embedder:
+    name: sentence-transformers
+    model_name: sentence-transformers/all-MiniLM-L6-v2
+comparisons:
+- - tfidf_baseline
+  - minilm_dense

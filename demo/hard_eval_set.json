@@ -1,0 +1,294 @@
+[
+  {
+    "id": "h01",
+    "question": "Which component keeps a nearby copy so repeated requests avoid contacting the origin?",
+    "relevant_doc_ids": [
+      "cache",
+      "cdn"
+    ]
+  },
+  {
+    "id": "h02",
+    "question": "Where are static files served from geographically close edge locations?",
+    "relevant_doc_ids": [
+      "cdn"
+    ]
+  },
+  {
+    "id": "h03",
+    "question": "Which mechanism can make a changed record continue resolving to an old address?",
+    "relevant_doc_ids": [
+      "dns"
+    ]
+  },
+  {
+    "id": "h04",
+    "question": "What controls how long a name lookup answer stays in a resolver cache?",
+    "relevant_doc_ids": [
+      "dns"
+    ]
+  },
+  {
+    "id": "h05",
+    "question": "Which protocol multiplexes streams while still using TCP?",
+    "relevant_doc_ids": [
+      "http"
+    ]
+  },
+  {
+    "id": "h06",
+    "question": "Which protocol maps web requests onto UDP and supports connection migration?",
+    "relevant_doc_ids": [
+      "quic"
+    ]
+  },
+  {
+    "id": "h07",
+    "question": "What provides reliable ordered byte delivery and retransmission?",
+    "relevant_doc_ids": [
+      "tcp"
+    ]
+  },
+  {
+    "id": "h08",
+    "question": "What protects data in transit by negotiating session keys and validating certificates?",
+    "relevant_doc_ids": [
+      "tls"
+    ]
+  },
+  {
+    "id": "h09",
+    "question": "Which component routes requests to healthy backend instances using least connections?",
+    "relevant_doc_ids": [
+      "load_balancer"
+    ]
+  },
+  {
+    "id": "h10",
+    "question": "Which server-side intermediary can route by URL path and terminate HTTPS?",
+    "relevant_doc_ids": [
+      "reverse_proxy",
+      "load_balancer"
+    ]
+  },
+  {
+    "id": "h11",
+    "question": "What is the API-facing entry point that applies quotas, token checks and request transformations?",
+    "relevant_doc_ids": [
+      "api_gateway"
+    ]
+  },
+  {
+    "id": "h12",
+    "question": "Which intermediary can cache responses as well as forward requests to origin servers?",
+    "relevant_doc_ids": [
+      "reverse_proxy",
+      "cdn"
+    ]
+  },
+  {
+    "id": "h13",
+    "question": "What technique divides records among nodes using a hash of a shard key?",
+    "relevant_doc_ids": [
+      "sharding"
+    ]
+  },
+  {
+    "id": "h14",
+    "question": "What technique keeps multiple copies of the same database data on different nodes?",
+    "relevant_doc_ids": [
+      "replication"
+    ]
+  },
+  {
+    "id": "h15",
+    "question": "Which approach can make reads stale when followers have not caught up?",
+    "relevant_doc_ids": [
+      "replication",
+      "consistency"
+    ]
+  },
+  {
+    "id": "h16",
+    "question": "What storage type exposes a virtual disk as addressable blocks?",
+    "relevant_doc_ids": [
+      "block_storage"
+    ]
+  },
+  {
+    "id": "h17",
+    "question": "What storage type retrieves whole data units using bucket and object keys?",
+    "relevant_doc_ids": [
+      "object_storage"
+    ]
+  },
+  {
+    "id": "h18",
+    "question": "Which storage is commonly used for media and backups and accessed through HTTP APIs?",
+    "relevant_doc_ids": [
+      "object_storage"
+    ]
+  },
+  {
+    "id": "h19",
+    "question": "What storage is typically formatted with a filesystem by the host operating system?",
+    "relevant_doc_ids": [
+      "block_storage"
+    ]
+  },
+  {
+    "id": "h20",
+    "question": "What describes whether a read can see a recently acknowledged write across replicas?",
+    "relevant_doc_ids": [
+      "consistency",
+      "replication"
+    ]
+  },
+  {
+    "id": "h21",
+    "question": "What happens when a cached response is served after its underlying value has changed?",
+    "relevant_doc_ids": [
+      "cache",
+      "consistency"
+    ]
+  },
+  {
+    "id": "h22",
+    "question": "Which header family and validators help a browser decide whether a response can be reused?",
+    "relevant_doc_ids": [
+      "http",
+      "cache"
+    ]
+  },
+  {
+    "id": "h23",
+    "question": "What directs a hostname to an IPv4 or IPv6 address?",
+    "relevant_doc_ids": [
+      "dns"
+    ]
+  },
+  {
+    "id": "h24",
+    "question": "Which traffic-distribution method can be slow to reflect a backend change because of resolver caches?",
+    "relevant_doc_ids": [
+      "dns",
+      "load_balancer"
+    ]
+  },
+  {
+    "id": "h25",
+    "question": "What can maintain a client session on the same backend across requests?",
+    "relevant_doc_ids": [
+      "load_balancer"
+    ]
+  },
+  {
+    "id": "h26",
+    "question": "Which intermediary represents the server side and forwards incoming client requests to backend servers?",
+    "relevant_doc_ids": [
+      "reverse_proxy"
+    ]
+  },
+  {
+    "id": "h27",
+    "question": "Which protocol does HTTP/3 use as its transport foundation?",
+    "relevant_doc_ids": [
+      "quic"
+    ]
+  },
+  {
+    "id": "h28",
+    "question": "Which security protocol can be terminated at a gateway or proxy?",
+    "relevant_doc_ids": [
+      "tls",
+      "api_gateway",
+      "reverse_proxy"
+    ]
+  },
+  {
+    "id": "h29",
+    "question": "What can enforce API quotas and validate access tokens before a microservice receives a request?",
+    "relevant_doc_ids": [
+      "api_gateway"
+    ]
+  },
+  {
+    "id": "h30",
+    "question": "Which architecture distributes cached content across points of presence?",
+    "relevant_doc_ids": [
+      "cdn"
+    ]
+  },
+  {
+    "id": "h31",
+    "question": "What is the difference between splitting ownership and maintaining copies of records?",
+    "relevant_doc_ids": [
+      "sharding",
+      "replication"
+    ]
+  },
+  {
+    "id": "h32",
+    "question": "Which approach improves read scale by sending queries to followers?",
+    "relevant_doc_ids": [
+      "replication"
+    ]
+  },
+  {
+    "id": "h33",
+    "question": "What can provide session-level read-your-writes without guaranteeing one global order?",
+    "relevant_doc_ids": [
+      "consistency"
+    ]
+  },
+  {
+    "id": "h34",
+    "question": "Which protocol's byte stream does not preserve application message boundaries?",
+    "relevant_doc_ids": [
+      "tcp"
+    ]
+  },
+  {
+    "id": "h35",
+    "question": "What reduces handshake delay and avoids cross-stream head-of-line blocking for HTTP/3?",
+    "relevant_doc_ids": [
+      "quic"
+    ]
+  },
+  {
+    "id": "h36",
+    "question": "Which intermediary hides backend topology and can perform path-based routing?",
+    "relevant_doc_ids": [
+      "reverse_proxy",
+      "api_gateway"
+    ]
+  },
+  {
+    "id": "h37",
+    "question": "What can use TTL and purge APIs to control edge copy freshness?",
+    "relevant_doc_ids": [
+      "cdn"
+    ]
+  },
+  {
+    "id": "h38",
+    "question": "Which database technique requires choosing a key to determine the node owning a record?",
+    "relevant_doc_ids": [
+      "sharding"
+    ]
+  },
+  {
+    "id": "h39",
+    "question": "Which replication mode waits for replica acknowledgement before confirming a write?",
+    "relevant_doc_ids": [
+      "replication"
+    ]
+  },
+  {
+    "id": "h40",
+    "question": "Which consistency guarantee makes operations appear in one real-time global order?",
+    "relevant_doc_ids": [
+      "consistency"
+    ]
+  }
+]
