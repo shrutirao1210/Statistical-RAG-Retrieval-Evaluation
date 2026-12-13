@@ -31,9 +31,6 @@ env/
 .env
 .env.*
 
-# Private human-evaluation materials
-human_evaluation/
-human_rating_sheet_filled.csv
 
 # Local experiment archive (individual files are retained separately)
 rag-evaluation-framework-expanded-experiments.zip
