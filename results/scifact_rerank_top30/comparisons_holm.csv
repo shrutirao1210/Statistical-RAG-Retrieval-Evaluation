@@ -1,0 +1,33 @@
+config_a,config_b,metric,mean_a,mean_b,diff,diff_ci_low,diff_ci_high,p_value,significant,verdict,p_adjusted,significant_holm
+tfidf,tfidf_rerank,precision@1,0.156667,0.426667,-0.27,-0.323333,-0.216667,5e-05,True,tfidf_rerank is significantly better (delta=-0.2700; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,recall@1,0.144167,0.402333,-0.258167,-0.310393,-0.206222,5e-05,True,tfidf_rerank is significantly better (delta=-0.2582; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,ndcg@1,0.156667,0.426667,-0.27,-0.323333,-0.216667,5e-05,True,tfidf_rerank is significantly better (delta=-0.2700; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,hit_rate@1,0.156667,0.426667,-0.27,-0.323333,-0.216667,5e-05,True,tfidf_rerank is significantly better (delta=-0.2700; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,precision@3,0.112222,0.18,-0.067778,-0.084444,-0.051111,5e-05,True,tfidf_rerank is significantly better (delta=-0.0678; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,recall@3,0.308611,0.485111,-0.1765,-0.222892,-0.130833,5e-05,True,tfidf_rerank is significantly better (delta=-0.1765; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,ndcg@3,0.243088,0.460794,-0.217706,-0.26128,-0.174173,5e-05,True,tfidf_rerank is significantly better (delta=-0.2177; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,hit_rate@3,0.33,0.51,-0.18,-0.23,-0.133333,5e-05,True,tfidf_rerank is significantly better (delta=-0.1800; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,precision@5,0.079333,0.118667,-0.039333,-0.051333,-0.028,5e-05,True,tfidf_rerank is significantly better (delta=-0.0393; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,recall@5,0.356222,0.519667,-0.163444,-0.210947,-0.118054,5e-05,True,tfidf_rerank is significantly better (delta=-0.1634; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,ndcg@5,0.263426,0.475263,-0.211837,-0.254086,-0.170574,5e-05,True,tfidf_rerank is significantly better (delta=-0.2118; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,hit_rate@5,0.376667,0.54,-0.163333,-0.210083,-0.116667,5e-05,True,tfidf_rerank is significantly better (delta=-0.1633; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,mrr,0.250657,0.474462,-0.223804,-0.267359,-0.181712,5e-05,True,tfidf_rerank is significantly better (delta=-0.2238; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,faithfulness,1.0,1.0,0.0,0.0,0.0,1.0,False,no significant difference (delta=+0.0000; p=1.0000),1.0,False
+tfidf,tfidf_rerank,answer_relevance,0.130346,0.142675,-0.012329,-0.017541,-0.007319,5e-05,True,tfidf_rerank is significantly better (delta=-0.0123; p=0.0000),0.0008,True
+tfidf,tfidf_rerank,context_utilization,0.033824,0.033893,-6.8e-05,-0.00128,0.001149,0.913454,False,no significant difference (delta=-0.0001; p=0.9135),1.0,False
+minilm,minilm_rerank,precision@1,0.493333,0.583333,-0.09,-0.14,-0.04,0.00075,True,minilm_rerank is significantly better (delta=-0.0900; p=0.0007),0.0091,True
+minilm,minilm_rerank,recall@1,0.475667,0.556333,-0.080667,-0.126781,-0.033831,0.0011,True,minilm_rerank is significantly better (delta=-0.0807; p=0.0011),0.0091,True
+minilm,minilm_rerank,ndcg@1,0.493333,0.583333,-0.09,-0.14,-0.04,0.00075,True,minilm_rerank is significantly better (delta=-0.0900; p=0.0007),0.0091,True
+minilm,minilm_rerank,hit_rate@1,0.493333,0.583333,-0.09,-0.14,-0.04,0.00075,True,minilm_rerank is significantly better (delta=-0.0900; p=0.0007),0.0091,True
+minilm,minilm_rerank,precision@3,0.232222,0.252222,-0.02,-0.034444,-0.005556,0.013149,True,minilm_rerank is significantly better (delta=-0.0200; p=0.0131),0.092043,False
+minilm,minilm_rerank,recall@3,0.643111,0.691111,-0.048,-0.088003,-0.008718,0.018999,True,minilm_rerank is significantly better (delta=-0.0480; p=0.0190),0.11399399999999998,False
+minilm,minilm_rerank,ndcg@3,0.582703,0.647812,-0.065109,-0.101187,-0.028814,0.0008,True,minilm_rerank is significantly better (delta=-0.0651; p=0.0008),0.0091,True
+minilm,minilm_rerank,hit_rate@3,0.666667,0.716667,-0.05,-0.09,-0.01,0.027349,True,minilm_rerank is significantly better (delta=-0.0500; p=0.0273),0.136745,False
+minilm,minilm_rerank,precision@5,0.161333,0.168,-0.006667,-0.014667,0.001333,0.125544,False,no significant difference (delta=-0.0067; p=0.1255),0.502176,False
+minilm,minilm_rerank,recall@5,0.731111,0.754,-0.022889,-0.053946,0.0075,0.149293,False,no significant difference (delta=-0.0229; p=0.1493),0.502176,False
+minilm,minilm_rerank,ndcg@5,0.618827,0.672814,-0.053986,-0.083971,-0.024174,0.00055,True,minilm_rerank is significantly better (delta=-0.0540; p=0.0005),0.0077,True
+minilm,minilm_rerank,hit_rate@5,0.746667,0.773333,-0.026667,-0.06,0.003333,0.154992,False,no significant difference (delta=-0.0267; p=0.1550),0.502176,False
+minilm,minilm_rerank,mrr,0.596222,0.663914,-0.067692,-0.101188,-0.033785,0.00025,True,minilm_rerank is significantly better (delta=-0.0677; p=0.0002),0.00375,True
+minilm,minilm_rerank,faithfulness,1.0,1.0,0.0,0.0,0.0,1.0,False,no significant difference (delta=+0.0000; p=1.0000),1.0,False
+minilm,minilm_rerank,answer_relevance,0.162084,0.168866,-0.006782,-0.010869,-0.002945,0.0007,True,minilm_rerank is significantly better (delta=-0.0068; p=0.0007),0.0091,True
+minilm,minilm_rerank,context_utilization,0.036036,0.033066,0.00297,0.002037,0.003915,5e-05,True,minilm is significantly better (delta=+0.0030; p=0.0000),0.0008,True
